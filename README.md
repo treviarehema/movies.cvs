@@ -8,7 +8,8 @@ It also includes a Python script to analyze the dataset using **pandas** and **m
 
 ## 📂 Files
 - `movies.csv` → Dataset of 15 movies  
-- `analyze_movies.py` → Python script for analysis  
+- `analyze_movies.py` → Python script for analysis
+ python analyze_movies.py
 
 ---
 
